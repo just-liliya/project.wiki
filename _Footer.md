@@ -1,1 +1,2 @@
-![](blob:https://web.telegram.org/bec96193-f6d9-4f7d-a4e5-7ffcc457f594)
+
+![image](https://user-images.githubusercontent.com/125076329/225826655-20c270db-c4eb-46fa-ba38-44ce68b3557f.png)
